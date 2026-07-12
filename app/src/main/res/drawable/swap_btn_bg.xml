@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Circular button for swap icon -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:startColor="#9B6DFF"
+        android:endColor="#6A3FD0"
+        android:angle="135"
+        android:type="linear" />
+</shape>

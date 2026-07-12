@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background -->
+    <color name="bg_dark">#0D0F1A</color>
+    <color name="card_bg">#161B2E</color>
+    <color name="input_bg">#0D0F1A</color>
+    <color name="result_card_bg">#1A2040</color>
+
+    <!-- Accent colors -->
+    <color name="accent_purple">#9B6DFF</color>
+    <color name="accent_purple_dark">#6A3FD0</color>
+    <color name="accent_mint">#00D4AA</color>
+    <color name="accent_pink">#FF6B9D</color>
+
+    <!-- Text -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#8892A4</color>
+
+    <!-- Chip -->
+    <color name="chip_selected_bg">#9B6DFF</color>
+    <color name="chip_unselected_bg">#1E2440</color>
+    <color name="chip_selected_stroke">#9B6DFF</color>
+    <color name="chip_unselected_stroke">#2E3554</color>
+    <color name="chip_selected_text">#FFFFFF</color>
+    <color name="chip_unselected_text">#8892A4</color>
+
+    <!-- Misc -->
+    <color name="divider_color">#2E3554</color>
+    <color name="spinner_arrow">#9B6DFF</color>
+    <color name="swap_btn_bg">#1E2440</color>
+    <color name="transparent">#00000000</color>
+</resources>

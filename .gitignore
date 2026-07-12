@@ -1,0 +1,36 @@
+# Built artifacts
+**/build/
+*.apk
+*.aar
+*.ap_
+build/
+
+# Gradle files
+.gradle/
+/build
+/captures
+
+# IDEs/Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+
+# User-specific configuration
+local.properties
+.DS_Store
+
+# Log files
+*.log
+
+# Mobile security
+signing.properties
+secrets.properties
+🔑*
+*.keystore
+*.jks
+
+# OS files
+Thumbs.db
+Desktop.ini

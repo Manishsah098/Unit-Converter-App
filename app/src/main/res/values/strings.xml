@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="convert">CONVERT</string>
+    <string name="result_label">Result</string>
+    <string name="formula_label">Formula</string>
+    <string name="from_label">FROM</string>
+    <string name="to_label">TO</string>
+    <string name="category_label">CATEGORY</string>
+    <string name="swap_desc">Swap units</string>
+    <string name="footer_text">Oasis Infobyte · Unit Converter</string>
+    <string name="error_empty">Please enter a value to convert</string>
+    <string name="error_invalid">Invalid number — please enter a valid numeric value</string>
+</resources>
